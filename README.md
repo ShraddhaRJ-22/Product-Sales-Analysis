@@ -15,12 +15,5 @@ The dataset used in this project is available publicly on Kaggle: https://www.ka
 Please note that you may need to create a free Kaggle account to access the dataset.
 
 
-### Task List:
-
-- [ ] Import libraries and load data
-- [ ] Clean and preprocess data
-- [ ] Conduct exploratory data analysis
-- [ ] Draw conclusions and insights
-
 
 
